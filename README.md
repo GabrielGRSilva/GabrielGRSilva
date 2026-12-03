@@ -1,30 +1,39 @@
-# Gabriel Silva 👋
-**Backend Software Engineer | Security Champion | Application Security (AppSec) | PHP, Laravel, Golang**
+# Gabriel Silva
 
-I design secure server-side architectures, audit financial APIs, and translate complex engineering challenges into crystal-clear technical documentation. 
+**Backend Software Engineer | Go & PHP (Laravel/Lumen) | APIs, SQL & AppSec**
 
-Backed by a **Master's degree in Technology-Mediated Education**, I don't just write code, I also act as a **Security Champion**, helping my teammates make applications more secure and robust. I bring scientific rigor and pedagogical clarity to software engineering, ensuring systems are both mathematically sound and flawlessly documented.
+I build and maintain server-side applications, REST integrations and security tooling with a focus on reliability, clean architecture and practical technical documentation.
 
-### 🛡️ What I Do & Where I'm Growing
-- 💼 **Current Work:** Developing enterprise backend systems (PHP/Laravel) in the retail tech and payment sector. I validate live XML schemas, optimize relational databases, maintain and build REST APIs, and enforce secure data flows for point-of-sale environments. *(Note: My daily enterprise commits reside in private company repositories).*
-- 🌱 **Leveling Up At:** 
-  - **Boot.dev:** Mastering advanced backend architecture, algorithms, and Python;
-  - **PortSwigger Web Security Academy:** Solving advanced AppSec labs and writing security audit write-ups;
-  - **Google Skills:** Learning about Cloud Cybersecurity, including OWASP and NIST CSF;
-  - **UNINTER:** Currently pursuing an Associate's Degree in Systems Analysis and Development.
-- 🎯 **Goal:** Transitioning into a dedicated Application Security Engineer or Security-focused Backend role within a remote, asynchronous team.
+Backed by a Master's degree in Technology-Mediated Education and hands-on experience as a Security Champion, I prioritize written Technical Specifications (Tech Specs), automated testing and explicit trust boundaries over ad-hoc fixes.
 
-### 🛠️ Tech Stack & Competencies
-- **Backend Architecture:** PHP, Laravel, Lumen, Golang, Node.js, RESTful API Design;
-- **Databases & Infrastructure:** MySQL, MariaDB, PostgreSQL, Query Optimization;
-- **Security & AppSec:** OWASP Top 10 mitigation, Dynamic SQL Auditing, Secure Code Review, Input Sanitization;
-- **Tools & Workflows:** Burp Suite, Git, Cursor, Linux, Postman, XML Schema Validation, Async Documentation, and more.
+## Background & Current Focus
 
-### 🧠 Engineering Principles
-- **Security by Design:** Building resilience, strict validation, and data protection into APIs from line one;
-- **Pedagogical Rigor:** Leveraging my educational background to create robust architectural guidelines that bridge the gap between Development and Security teams. I strongly believe documentation should be a primary focus, as it helps teams organize ideas, identify gaps, onboard new colleagues, and audit applications when needed;
-- **Clean & Testable Code:** Deeply committed to SOLID principles, structural data integrity, and long-term maintainability.
+- **Production Experience:** Built and maintained enterprise multi-tenant SaaS/ERP backend systems using **PHP (Laravel/Lumen)**, **Node.js (JavaScript/TypeScript)** and **MySQL/MariaDB** in the retail tech and payments sector, covering financial modules, payment gateway integrations, webhooks, fiscal routines (NF-e/NFC-e/MDF-e), SQL query optimization and CI/CD pipelines (Azure DevOps).
 
----
+- **Open-Source & Go Engineering:** Creator and maintainer of **[SAMUH](https://github.com/GabrielGRSilva/samuh)**, a concurrent CLI Static Application Security Testing (SAST) scanner written in **Go** for PHP, JavaScript, TypeScript and Node.js codebases.
 
-📫 **Let's connect:** [LinkedIn](https://www.linkedin.com/in/gabrielgrsilva) | ✉️ gabrielgrsilva@outlook.com.br
+- **Currently Studying:**
+  - **UNINTER:** Undergraduate degree in Systems Analysis and Development (ADS, expected 2027).
+  - **Boot.dev:** Deepening backend fundamentals in **Go**, **Docker** and distributed architecture (Top 1.2% global leaderboard).
+  - **PortSwigger Web Security Academy & Google Cloud Cybersecurity:** Practicing web vulnerability analysis aligned with **OWASP Top 10** and **NIST CSF 2.0**.
+  
+- **Availability:** Open to **100% remote** Backend Engineer roles (**Go**, **PHP/Laravel**, or **Node.js/TypeScript**) with a strong focus on Security by Design and open to Application Security (AppSec) roles.
+
+## Tech Stack & Competencies
+
+- **Backend:** Go (Golang), PHP (Laravel, Lumen), Node.js (JavaScript, TypeScript), REST APIs, Webhooks
+- **Databases:** MySQL, MariaDB (production), PostgreSQL (projects & migrations), SQL Query Optimization
+- **Testing & Quality:** Automated Testing, Clean Code, SOLID, Technical Specifications (Tech Specs & PoCs), Code Review
+- **Security (AppSec):** OWASP Top 10, NIST CSF 2.0, SAST, Secure Code Review, Input Validation, Access Control & Auth Auditing (OAuth 2.0, Sessions), Burp Suite
+- **Tooling & Environment:** Linux, Git/GitHub, Azure DevOps (CI/CD), GitHub Actions, Docker (basics), Postman
+
+## Engineering Principles
+
+- **Security by Design:** Treat external inputs, logs and integrations as untrusted by default, enforcing clear trust boundaries from day one.
+- **Documentation as Engineering:** Use concise Tech Specs and PoCs to align trade-offs, simplify onboarding and prevent technical debt before writing production code.
+- **Measurable Improvements:** Validate performance fixes with controlled benchmarks, eliminate root causes via logs and tests and keep codebases maintainable.
+
+## Connect
+
+- **LinkedIn:** [linkedin.com/in/gabrielgrsilva](https://www.linkedin.com/in/gabrielgrsilva)
+- **Email:** gabrielgrsilva@outlook.com.br
